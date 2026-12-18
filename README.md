@@ -36,10 +36,18 @@ DongDong release binaries
 | Repository | Repository URL |
 | :--- | :--- |
 | **All-in-One Nuvio** | `https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/manifest.json` |
+| **All-in-One Nuvio (D3adlyRocket Fork)** *(Movies, Series, Anime, Indian — alternative All-in-One fork)* | `https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json` |
 | **Phisher Nuvio** | `https://raw.githubusercontent.com/phisher98/phisher-nuvio-providers/refs/heads/main/manifest.json` |
 | **Yoru Nuvio** | `https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json` |
 
 ### 4. Stremio Add-ons
+
+#### Direct HTTP Add-ons (No Debrid Needed)
+
+| Add-on | Manifest URL | Description |
+| :--- | :--- | :--- |
+| **Stravo II** | `https://v2.stravo.site/local/manifest.json` | Direct HTTP Movies & Series with subtitles & multilingual audio |
+| **Hyper** | `https://hyper.stravo.site/local/manifest.json` | Fast Direct HTTP streams (IMDb/TMDB/TVDB) with multilingual audio |
 
 1. Browse [stremio-addons.net](https://stremio-addons.net/) (e.g., **AIOStreams**, **MediaFusion**, **Comet**, **Torrentio**).
 2. Configure your preferred add-on and copy its `manifest.json` URL.
