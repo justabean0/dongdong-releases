@@ -1,0 +1,22 @@
+{
+  "name": "DongDong Starter Pack",
+  "version": 1,
+  "nuvioRepos": [
+    "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/manifest.json",
+    "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/manifest.json"
+  ],
+  "stremioAddons": [
+    "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json",
+    "https://v2.stravo.site/local/manifest.json",
+    "https://opensubtitlesv3-pro.dexter21767.com/manifest.json",
+    "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+    "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/manifest.json",
+    "https://dearbulut.github.io/iptv/stremio/manifest.json"
+  ],
+  "jsRepos": [
+    "https://raw.githubusercontent.com/akashdh11/skystream-plugins/main/repo.json",
+    "https://raw.githubusercontent.com/likhithkrishna1103-tech/Hindmovie/main/repo.json",
+    "https://raw.githubusercontent.com/arranoust/MiraiExt-SkyStream/main/repo.json",
+    "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/repo.json"
+  ]
+}

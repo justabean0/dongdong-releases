@@ -1,6 +1,10 @@
 # dongdong-releases
 DongDong release binaries
 
+## DongDong Starter Pack
+
+Import everything below in one shot using [`bundle.json`](https://raw.githubusercontent.com/justabean0/dongdong-releases/main/bundle.json).
+
 ## Extension Repositories
 
 ### 1. DongDong Providers (SkyStream Native)
@@ -36,7 +40,7 @@ DongDong release binaries
 | Repository | Repository URL |
 | :--- | :--- |
 | **All-in-One Nuvio** | `https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/manifest.json` |
-| **All-in-One Nuvio (D3adlyRocket Fork)** *(Movies, Series, Anime, Indian — alternative All-in-One fork)* | `https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json` |
+| **CB Provider Repo** | `https://raw.githubusercontent.com/SA7ANI/cb-providers/main/manifest.json` |
 | **Phisher Nuvio** | `https://raw.githubusercontent.com/phisher98/phisher-nuvio-providers/refs/heads/main/manifest.json` |
 | **Yoru Nuvio** | `https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json` |
 
@@ -46,8 +50,13 @@ DongDong release binaries
 
 | Add-on | Manifest URL | Description |
 | :--- | :--- | :--- |
+| **HdHub** | `https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json` | Direct HTTP Movies & Series (2160p/1080p/720p) |
 | **Stravo II** | `https://v2.stravo.site/local/manifest.json` | Direct HTTP Movies & Series with subtitles & multilingual audio |
 | **Hyper** | `https://hyper.stravo.site/local/manifest.json` | Fast Direct HTTP streams (IMDb/TMDB/TVDB) with multilingual audio |
+| **opensubtitles PRO** | `https://opensubtitlesv3-pro.dexter21767.com/manifest.json` | Subtitles for movies & series |
+| **Streaming Catalogs** | `https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json` | Streaming service catalogs for movies & series |
+| **USA TV Next** | `https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/manifest.json` | Live TV channels (US) |
+| **IPTV Nexus** | `https://dearbulut.github.io/iptv/stremio/manifest.json` | Live TV, movies & series IPTV catalogs/streams |
 
 1. Browse [stremio-addons.net](https://stremio-addons.net/) (e.g., **AIOStreams**, **MediaFusion**, **Comet**, **Torrentio**).
 2. Configure your preferred add-on and copy its `manifest.json` URL.
