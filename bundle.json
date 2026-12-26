@@ -28,5 +28,36 @@
                     "https://raw.githubusercontent.com/likhithkrishna1103-tech/Hindmovie/main/repo.json",
                     "https://raw.githubusercontent.com/arranoust/MiraiExt-SkyStream/main/repo.json",
                     "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/repo.json"
-                ]
+                ],
+    "nuvioEnabledScrapers":  [
+                                 "purstream",
+                                 "4khdhub",
+                                 "moviesdrive",
+                                 "vidlink"
+                             ],
+    "cloudstreamInstallPlugins":  [
+                                      "CineStream",
+                                      "FourKHDHub",
+                                      "MoviesDrive"
+                                  ],
+    "jsInstallPlugins":  [
+                             "dev.akash.stars.4khd",
+                             "dev.akash.stars.moviesdrive",
+                             "com.igris.repo.cinestream"
+                         ],
+    "pinnedProviders":  [
+                            "nuvio:purstream",
+                            "nuvio:4khdhub",
+                            "nuvio:moviesdrive",
+                            "nuvio:vidlink",
+                            "stremio:https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json",
+                            "stremio:https://v2.stravo.site/local/manifest.json",
+                            "stremio:https://hyper.stravo.site/local/manifest.json",
+                            "cs3:d975f78227/CineStream",
+                            "cs3:6e0a319f01/FourKHDHub",
+                            "cs3:d975f78227/MoviesDrive",
+                            "dev.akash.stars.4khd",
+                            "dev.akash.stars.moviesdrive",
+                            "com.igris.repo.cinestream"
+                        ]
 }
